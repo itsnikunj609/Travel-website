@@ -1,0 +1,109 @@
+
+body{
+    font-family: sans-serif;
+}
+.search-second {
+    width: 20px;
+    height: 20px;
+}
+.searchbar-second{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    border: 1px solid rgb(215, 211, 211);
+    border-radius: 25px;
+    padding: 15px 18px;
+    width: 400px;
+    justify-content: space-between;
+}
+
+.header-second{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.searchbar-second:hover{
+    width: 450px;
+    transition: 0.4s;
+    transform:translateY(-10px) scale(1.05);
+    background:rgb(244, 69, 101);
+    color: white;
+    gap:60px;
+    cursor:pointer;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding: 12px 18px;
+}
+
+.separation{
+    width: 100vw;
+    height: 2px;
+    background-color:#ffffff;
+    margin-top: 5px;
+}
+.main{
+    margin-top: 15px;
+}
+.cardcontainer-one{
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+    padding: 20px 15px;
+    overflow:scroll;
+    height: 55vh;
+    scrollbar-width: none;
+}
+.card img{
+    height: 300px;
+    width: 300px;
+    object-fit: cover;
+    border-radius: 30px;
+
+}
+.cards img{
+    height: 300px;
+    width: 300px;
+    object-fit: cover;
+    border-radius: 30px;
+
+}
+.card{
+    border-radius: 30px;
+    border: 1px ;
+    height: 300px;
+    width: 300px;
+    
+}
+.main h2{
+    margin-left: 10px;
+}
+.cards{
+    border-radius: 30px;
+    border: 1px ;
+    height: 300px;
+    width: 300px;
+    
+}
+.search-input{
+    border: none;
+    border-radius: 20px;
+    padding: 20px 15px;
+}
+.card:hover{
+    transition: 0.3s;
+    transform: translateY(-10px) scale(1.05);
+}
+.cards:hover{
+    transition: 0.3s;
+    transform: translateY(-10px) scale(1.05);
+}
+.cardcontainer-two{
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+    padding: 20px 15px;
+    overflow:scroll;
+    height: 55vh;
+    scrollbar-width: none;
+}
